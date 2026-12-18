@@ -8,8 +8,8 @@ An end-to-end Natural Language Processing (NLP) project that classifies news hea
 
 ## 📸 Application Preview
 
-![NewsPulse Application Preview1](Screenshots/screemshot1.png)
-![NewsPulse Application Preview2](Screenshots/screemshot2.png)
+![NewsPulse Application Preview1](Screenshots/screenshot1.png)
+![NewsPulse Application Preview2](Screenshots/screenshot2.png)
 
 ## 📌 Project Overview
 
